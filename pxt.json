@@ -1,0 +1,59 @@
+{
+    "name": "Fractured Continuum",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "arcade-sprite-util": "github:jwunderl/arcade-sprite-util#v0.4.1",
+        "pxt-arcade-image-transform": "github:robo-technical-group/pxt-arcade-image-transform#v1.0.9",
+        "arcade-shader": "github:riknoll/arcade-shader#d2a2572906fdb68ff429f337e30606b069e688ea",
+        "multiplayer": "*",
+        "arcade-fancy-text": "github:riknoll/arcade-fancy-text#v0.2.0",
+        "Timers": "github:microsoft/arcade-timers#v1.1.0",
+        "Color Fading": "github:jwunderl/pxt-color#v0.2.3",
+        "Arcade Easing": "github:Chimbrodapro/arcade-easing#d2068fdcc8ef0c2261a0cd70cc2c10efcd6a7712",
+        "browser-events": "*",
+        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2",
+        "BetterArrays": "github:sargedev/betterarrays#v1.2.3"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "v2.0.56",
+        "tag": "v2.0.56",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/2e47d3464cf6ea715ec6e630834bbe15bc2f6feb",
+        "target": "4.1.34",
+        "pxt": "11.3.59",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "palette": [
+        "#000000",
+        "#FFC2B1",
+        "#B93C21",
+        "#FF937C",
+        "#FF8135",
+        "#FFAE09",
+        "#C28748",
+        "#BFAC52",
+        "#873F16",
+        "#F8C540",
+        "#A82E3C",
+        "#A4833E",
+        "#5C4011",
+        "#E5CD55",
+        "#91783D",
+        "#310000"
+    ]
+}
